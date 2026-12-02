@@ -51,8 +51,7 @@ def startup():
 
 @app.get("/")
 def root():
-    return {"service": "NoteApi", "version": "v1", "status": "ok"}
-
+    return {"service": "NoteApi", "version": "v2", "status": "ok", "updated": True}
 
 @app.get("/notes", response_model=list[NoteOut])
 def list_notes():
